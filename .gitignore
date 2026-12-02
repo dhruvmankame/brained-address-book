@@ -55,3 +55,5 @@ GoogleService-Info.plist
 
 # AI development tool configuration
 .claude/
+
+AGENTS.md
