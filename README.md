@@ -1,4 +1,4 @@
-# Address Book — React Native Internship Assignment
+# Address Book — React Native 
 
 An Expo / React Native demo application implementing a four-digit sum verification flow and a local address book. Built for the Brained React Native internship assessment.
 
