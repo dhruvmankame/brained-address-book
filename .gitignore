@@ -39,3 +39,16 @@ yarn-error.*
 # generated native folders
 /ios
 /android
+
+# Submission exclusions
+coverage/
+.env
+.env.*
+!.env.example
+*.keystore
+credentials.json
+google-services.json
+GoogleService-Info.plist
+*.apk
+*.aab
+*.zip
