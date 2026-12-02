@@ -74,3 +74,10 @@ The Android preview APK was built successfully with EAS and installed on a physi
 - Android restart persistence, delete cancellation, empty state and invalid address form inputs were not yet confirmed at the time of this update. Update this section after testing them.
 - Screenshots, if supplied, are in `screenshots/`.
 <!-- submission-results:end -->
+
+## Assignment Deliverables
+
+- [Download Android APK](../../raw/main/Address%20Book.apk)
+- [Download Demonstration Video](../../raw/main/Address_book.mp4)
+- Complete application source code and automated tests are available in this repository.
+
